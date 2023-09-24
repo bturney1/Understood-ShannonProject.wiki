@@ -1,11 +1,13 @@
 # Shannon Apple Watch Monitoring
 ## 1. Team info: Team Understood
-   *  Benjamin Turney
+   * Benjamin Turney
    * Ethan Clark
    * Victor Savala
    * Luis Ocada
 ## 2. Vision Statement:
-VISION
+A program that grabs patient vitals from an Apple Watch for Shannon Health. The program will present this data to health
+professionals as well as analyze the data to predict trends in patient's vitals. It will also give the health professionals
+customizable alerts for when vitals breach certain thresholds.
 ## 3. Feature List:
 FEATURES
 ## 4. UML Use Case Diagram:
