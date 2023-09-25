@@ -14,7 +14,7 @@ customizable alerts for when vitals breach certain thresholds.
 * Alert patient and healthcare providers of abnormal readings.
 * Possibility of integration with Shannon's EHR
 ## 4. UML Use Case Diagram:
-USE CASE
+![](https://cdn.discordapp.com/attachments/1152687083253678209/1155688754376351795/Use_Case.png)
 ## 5. UI Sketches:
 UI
 ## 6. Key use-cases:
