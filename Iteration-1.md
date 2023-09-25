@@ -9,7 +9,10 @@ A program that grabs patient vitals from an Apple Watch for Shannon Health. The 
 professionals as well as analyze the data to predict trends in patient's vitals. It will also give the health professionals
 customizable alerts for when vitals breach certain thresholds.
 ## 3. Feature List:
-
+* Monitor and visualize patient vitals.
+* Analyze data to determine trends in the patient's vitals.
+* Alert patient and healthcare providers of abnormal readings.
+* Possibility of integration with Shannon's EHR
 ## 4. UML Use Case Diagram:
 USE CASE
 ## 5. UI Sketches:
