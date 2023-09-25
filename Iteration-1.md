@@ -22,4 +22,4 @@ KEY USE
 ## 7. Architecture:
 HealthKit API will be used to pull from the phone's vitals database.\
 CoreMotion Will be used for realtime data updates.\
-CloudKit JS Will be used to store data outside of the patient's devices and provide access to the healthcare providers.\
+CloudKit JS Will be used to store data outside of the patient's devices and provide access to the healthcare providers.
