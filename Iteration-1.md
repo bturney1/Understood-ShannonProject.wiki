@@ -18,7 +18,9 @@ customizable alerts for when vitals breach certain thresholds.
 ## 5. UI Sketches:
 UI
 ## 6. Key use-cases:
-KEY USE
+### Patient login:
+### Health professional login:
+### Displaying data:
 ## 7. Architecture:
 * **HealthKit API** will be used to pull from the phone's vitals database.
 * **CoreMotion** Will be used for realtime data updates.
