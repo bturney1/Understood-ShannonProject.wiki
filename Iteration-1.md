@@ -26,16 +26,22 @@ customizable alerts for when vitals breach certain thresholds.
 ***
 
 ## 6. Key use-cases:
-#### Patient login:
-
+#### Patient app:
+Allows the patient to login to the app. After login it will ensure that the information is being sent to the database. Then it
+will allow the patient to view their vitals in one place.
 ***
 
-#### Health professional login:
-
+#### Health app:
+The provider side will be a webpage where employees may log in to view a dashboard with notifications and a patient's list. The 
+alerts/notifications will alert the provider with falls, irregular trends, or critical vitals. Then the patient's list will give 
+a list of patient's that are assigned to certain provider's. This list will have a search option to make it easier to find specific 
+patients. Each patient in the patient's list will give the specific patient vitals for the provider to view and observe.
 ***
 
 #### Displaying data:
-
+The data used for display for both the patient's app and the health provider's app will be the same. The patient's app will have the
+data displayed on the app. Then the health provider's app will display data through the dashboard and through the specific patient's
+profiles.
 ***
 
 ## 7. Architecture:
