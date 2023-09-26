@@ -17,7 +17,7 @@ customizable alerts for when vitals breach certain thresholds.
 ![](https://cdn.discordapp.com/attachments/1152687083253678209/1155688754376351795/Use_Case.png)
 ## 5. UI Sketches:
 
-#### Patient login:
+#### Patient app view:
 ![Patient Side Example drawio (2)](https://github.com/bturney1/Understood-ShannonProject/assets/76751643/0f36d7bb-be68-4d7a-8fe3-18d36a762f83)
 ***
 
