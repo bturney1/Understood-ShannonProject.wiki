@@ -22,7 +22,7 @@ customizable alerts for when vitals breach certain thresholds.
 ***
 
 #### Health professional login:
-
+![Provider Side drawio](https://github.com/bturney1/Understood-ShannonProject/assets/76751643/aeb2d88e-5590-43da-8084-b7336790c042)
 ***
 
 ## 6. Key use-cases:
