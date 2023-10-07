@@ -38,7 +38,7 @@ profiles.
 
 
 ## 6. Sequence Diagrams:
-[Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.]
+![UserAppSequenceDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/b099566a-6621-45e1-8f36-7ba261078b22)
 
 ## 7. Architecture: Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
 
