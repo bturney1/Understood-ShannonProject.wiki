@@ -38,7 +38,7 @@ profiles.
 
 
 ## 6. Sequence Diagrams:
-![UserAppSequenceDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/b099566a-6621-45e1-8f36-7ba261078b22)
+![UserAppSequenceDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/63727d27-816a-4684-bbe8-4ca66c18a77d)
 
 ## 7. Architecture: Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
 
