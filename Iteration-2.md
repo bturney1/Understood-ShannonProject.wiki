@@ -48,7 +48,7 @@ profiles.
     List all proposed frameworks and libraries you plan to use including web server, database, helper libraries such as JSON helper libraries, Google maps, Facebook API, etc.
 
 ## 8. UML Class diagram(s):
-![image](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/57fc726d-acbb-401a-83c4-20bd743f4fdc)
+![image](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/ac9beb47-25e4-4fc5-a21a-47dce39b2a71)
 
 ## 9. Initial code:
 
