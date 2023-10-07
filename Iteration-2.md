@@ -13,7 +13,7 @@ customizable alerts for when vitals breach certain thresholds.
 Improved list the features from the previous iteration. Identify key features of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.
 * Monitor and visualize patient vitals.
 * Analyze data to determine trends in the patient's vitals.
-* Alert patient and healthcare providers of abnormal readings.
+* Alert patient and healthcare providers of abnormal readings and health events (such as falls).
 * Possibility of integration with Shannon's EHR
 
 ## 4. UML Use Case Diagram:
