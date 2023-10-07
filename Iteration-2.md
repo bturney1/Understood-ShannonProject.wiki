@@ -17,7 +17,7 @@ Improved list the features from the previous iteration. Identify key features of
 * Possibility of integration with Shannon's EHR
 
 ## 4. UML Use Case Diagram:
-![UseCaseDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/2a387f08-7e9b-4de4-ae60-4c534c733c78)
+![UseCaseDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/81619337-268c-4b18-b446-6170ff2bcbda)
 
 ## 5. Key use-cases:
 * Patient app:
