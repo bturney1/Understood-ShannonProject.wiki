@@ -16,11 +16,28 @@ Improved list the features from the previous iteration. Identify key features of
 * Alert patient and healthcare providers of abnormal readings.
 * Possibility of integration with Shannon's EHR
 
-## 4. UML Use Case Diagram: [Improved use case model from the previous iterations.]
+## 4. UML Use Case Diagram:
+[Improved use case model from the previous iterations.]
 
-## 5. Key use-cases: [Improved list of key use cases from the previous iteration.]
+## 5. Key use-cases:
+* Patient app:
+Allows the patient to login to the app. After login it will ensure that the information is being sent to the database. Then it
+will allow the patient to view their vitals in one place.
 
-## 6. Sequence Diagrams: [Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.]
+* Health app:
+The provider side will be a webpage where employees may log in to view a dashboard with notifications and a patient's list. The 
+alerts/notifications will alert the provider with falls, irregular trends, or critical vitals. Then the patient's list will give 
+a list of patient's that are assigned to certain provider's. This list will have a search option to make it easier to find specific 
+patients. Each patient in the patient's list will give the specific patient vitals for the provider to view and observe.
+
+* Displaying data:
+The data used for display for both the patient's app and the health provider's app will be the same. The patient's app will have the
+data displayed on the app. Then the health provider's app will display data through the dashboard and through the specific patient's
+profiles.
+
+
+## 6. Sequence Diagrams:
+[Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.]
 
 ## 7. Architecture: Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
 
