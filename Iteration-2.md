@@ -42,6 +42,12 @@ profiles.
 
 ## 7. Architecture: Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
 
+* HealthKit API - pulls patient vitals from the apple Health app
+* CoreMotion - realtime data updates
+* SwiftUI - mobile app UI
+* CSS, Javascript - Healthcare provider interface
+* [database]
+
     Include an architecture overview diagram (UML subsystem diagram) and its explanation, so we can see you have a basic understanding of the components and how they will interact.
     Include a picture of how your stack will appear in deployment if it is not standard.
     Discuss which architectural design pattern(s) you are following in your design (if any, among MVC, layered, client-server, repository, pipe-filter, etc.).
