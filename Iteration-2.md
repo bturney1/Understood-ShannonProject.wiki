@@ -28,7 +28,8 @@ will allow the patient to view their vitals in one place.
 The provider side will be a webpage where employees may log in to view a dashboard with notifications and a patient's list. The 
 alerts/notifications will alert the provider with falls, irregular trends, or critical vitals. Then the patient's list will give 
 a list of patient's that are assigned to certain provider's. This list will have a search option to make it easier to find specific 
-patients. Each patient in the patient's list will give the specific patient vitals for the provider to view and observe.
+patients. Each patient in the patient's list will give the specific patient vitals for the provider to view and observe. The specific
+patient's vitals will also try to show trends in the patient's health.
 
 * Displaying data:
 The data used for display for both the patient's app and the health provider's app will be the same. The patient's app will have the
