@@ -42,6 +42,7 @@ profiles.
 ![HealthAppSequenceDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/35ac21c0-b12d-4ae9-b097-8ca3d7e533b8)
 
 ## 7. Architecture: 
+![ArchitectureDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/ef660081-830c-434e-a04d-d37c71d11c42)
 * HealthKit API - pulls patient vitals from the apple Health app
 * CoreMotion - realtime data updates
 * SwiftUI - mobile app UI
