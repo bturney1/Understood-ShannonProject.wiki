@@ -41,11 +41,11 @@ profiles.
 
 ## 7. Architecture: 
 ![ArchitectureDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/ef660081-830c-434e-a04d-d37c71d11c42)
+* SwiftUI - mobile app UI, information gathered and sent to database
+* CSS, Javascript - Healthcare provider interface, location to display database information
 * HealthKit API - pulls patient vitals from the apple Health app
-* CoreMotion - realtime data updates
-* SwiftUI - mobile app UI
-* CSS, Javascript - Healthcare provider interface
-* Firebase - Server for hosing database
+* CoreMotion - realtime motion data updates, helpful for detecting falls
+* Firebase - Server for hosting database
 
 ## 8. UML Class diagram(s):
 ![image](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/ac9beb47-25e4-4fc5-a21a-47dce39b2a71)
