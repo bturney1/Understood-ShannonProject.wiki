@@ -55,7 +55,4 @@ profiles.
 ## 9. Initial code:
 Some [initial code](https://github.com/bturney1/Understood-ShannonProject/tree/main/Prototyping).
 ## 10. Project Timeline:
-
-    Make sure you have project backlog created in the Projects tab of your GitHub projects repo. Assign tasks to your team members.
-    Make a project timeline using [GitHub Project Roadmap](https://github.com/github/roadmap/projects?query=is%3Aopen) to show your project's planning of activities, dependencies, and task assignments. Add a snapshot of it here. Make sure that all task deadlines finish by the end of the semester before project presentation.
-    Include the current snapshot of your project timeline here and also provide a link to your project timeline (GitHub Project Roadmap)
+![image](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/82af98ff-ef36-49da-8331-30991171eaab)
