@@ -58,13 +58,7 @@ profiles.
 ![image](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/ac9beb47-25e4-4fc5-a21a-47dce39b2a71)
 
 ## 9. Initial code:
-
-    For this iteration the goals are to get everyone with a good development environment, getting familiar with the development stack you are using, and writing initial code.
-    If you want to write some prototyping code to test some library or framework you are using, put it in a special spot in your Github repository, for example in a prototyping/ directory.
-    You are required to have at least something there, including a hundred (or more) lines of original code. Please add a sentence or two to the wiki under this heading describing your initial implementation.
-    All members of the group need to be able to have the dev stack stood up on their own development platform.
-    Everyone will also need to make at least one commit to the GitHub repo for the group. If it is just a line in the readme so be it, but you need to have checked out the repo on your own computer and made the change there, don't just use the GitHub interface to edit.
-
+Some [initial code](https://github.com/bturney1/Understood-ShannonProject/tree/main/Prototyping).
 ## 10. Project Timeline:
 
     Make sure you have project backlog created in the Projects tab of your GitHub projects repo. Assign tasks to your team members.
