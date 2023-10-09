@@ -1,3 +1,3 @@
-### [Iteration 1](https://github.com/bturney1/Understood-ShannonProject/wiki/Iteration-1-%E2%80%90-Requirements)
+### [Iteration 1 - Requirements](https://github.com/bturney1/Understood-ShannonProject/wiki/Iteration-1-%E2%80%90-Requirements)
 
-### [Iteration 2](https://github.com/bturney1/Understood-ShannonProject/wiki/Iteration-2)
+### [Iteration 2 - Design](https://github.com/bturney1/Understood-ShannonProject/wiki/Iteration-2-%E2%80%90-Design)
