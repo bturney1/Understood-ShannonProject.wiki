@@ -5,9 +5,7 @@
    * Victor Savala
    * Luis Ocada
 ## 2. Vision Statement:
-A program that grabs patient vitals from an Apple Watch for Shannon Health. The program will present this data to health
-professionals as well as analyze the data to predict trends in patient's vitals. It will also give the health professionals
-customizable alerts for when vitals breach certain thresholds.
+An Apple Watch monitoring program that grabs patient vitals and displays it to health care professionals in Shannon Health. The program will record patient data into a database and analyze it to predict trends in a patient's vitals, which will all be displayed to Shannon health professionals in an easy to navigate user interface. Each patient will also have access to their own data and trends. The program will also have customizable alerts for when patient vitals reach certain thresholds, or when emergencies occur with patients, such as falls or vitals reaching critical values.
 
 ## 3. Feature List:
 Improved list the features from the previous iteration. Identify key features of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.
