@@ -13,8 +13,58 @@ The app will gather health data through Apple's HealthKit framework, analyze the
 HealthKit documentation - https://developer.apple.com/documentation/healthkit
 ### Overview
 This system will grab the patient's vitals from Apple's HealthKit. These vitals will be sent to a database and displayed for the patient to view on their personal phone. Then the health professional will have a website to access patient's vitals. The website will present a dashboard which will give notifications and alerts for vitals that are concerning. Then from the dashboard the professional can search for a specific patient or view the patient that gave the notification or alert. The search will be alphabetically sorted, and will give the list of patients that use the monitoring app. Clicking on a patient would give the patient profile, that will display all their vitals and give some analyzation for trends or warning. 
+***
+
 ## 2. Current system
+Currently, Shannon only tracks vitals that are taken in-office or through hospital provided equipment, not through a patient's devices.
+
+***
 
 ### 3. Proposed system
+
+
+
+#### Overview
+In our system, Shannon healthcare providers will have access to a larger range of vitals that have been collected through the patient's own devices. The hospital will not have to issue any hardware, and will have data spanning nearly 100% availability, provided the patient continues to wear their smart watch.
+
+#### Functional requirements:
+Mobile app:
+* login as patient
+* Read data from HealthKit
+* Analyze data for trends
+* Display this data to the patient in-app
+* Send data and analysis to our database
+
+Web UI:
+* login as healthcare professional
+* view priority notifications about only their patients
+* view a list of their patients
+* navigate to a specific patient to view their health data history
+
+#### Non functional requirements:
+##### Usability
+The data we collect should have some way for Shannon to feed it into their electronic health records' system (Epic EHR).
+##### Reliability
+Health data should be collected into the mobile app even if for some reason the database is unreachable, and uploaded when the connection is restored.
+##### Performance
+Battery drain should be considered wherever applicable, to minimize burden on patient's day-to-day usage.
+##### Supportability
+This system will exclusively function on devices running iOS 15 and greater, and requires a source of health sensors such as an Apple watch that publishes data to the HealthKit health store.
+##### Implementation
+App can be distributed through the official iOS App Store.
+##### Interface
+The mobile app interface will be made with SwiftUI, and the web UI will be made in javascript and CSS.
+##### Packaging
+We currently do not rely on any external dependencies for any part of this project. All sections (mobile app, database, and web UI) are self-contained. A private API will be used to securely send data between endpoints and the database.
+##### Legal
+Data will be secured securely, with read access being exclusively available to those who expressly need it because the patient is assigned to them.
+
+#### System models:
+        Scenarios
+        Use case model
+        Object model
+        Dynamic model
+        User interface—navigational paths and screen mock-ups
+
 
 ### 4. Glossary
