@@ -9,8 +9,11 @@ The app will gather health data through Apple's HealthKit framework, analyze the
  * Give health professionals trends and warnings for patients
 ### Definitions, acronyms, and abbreviations
  * HealthKit - a framework API provided by Apple for health and fitness data on iPhone and Apple Watch.
+ * Firebase - the base location to assist in cross platform app development
+ * Firestore - an application within Firebase which is used for building a cloud database
 ### References
-HealthKit documentation - https://developer.apple.com/documentation/healthkit
+HealthKit documentation - https://developer.apple.com/documentation/healthkit     
+Firebase documentation - https://firebase.google.com/docs/reference/js
 ### Overview
 This system will grab the patient's vitals from Apple's HealthKit. These vitals will be sent to a database and displayed for the patient to view on their personal phone. Then the health professional will have a website to access patient's vitals. The website will present a dashboard which will give notifications and alerts for vitals that are concerning. Then from the dashboard the professional can search for a specific patient or view the patient that gave the notification or alert. The search will be alphabetically sorted, and will give the list of patients that use the monitoring app. Clicking on a patient would give the patient profile, that will display all their vitals and give some analyzation for trends or warning. 
 ***
@@ -68,3 +71,9 @@ Data will be secured securely, with read access being exclusively available to t
 
 
 ### 4. Glossary
+### 5. First Implementation
+* Began working with Google Firestire Database on Firebase.
+* Implemented Firebase API on a sample local website to test connection to the database. Utilized sample HTML and CSS for the website, and javascript to import source scripts for firebase-app.js (basic firebase usage), firebase-auth.js (not utilized yet, but for user authentication), and firebase-firestore.js (for the firestore database functions). The script.js runs a function as soon as the page is loaded, which outputs all the current test data in from the database to the console log in the browser. 
+![image](https://github.com/bturney1/Understood-ShannonProject/assets/76751643/876b4b87-4aee-4412-ad42-0f098c3ac539)
+
+
