@@ -68,7 +68,8 @@ Data will be secured securely, with read access being exclusively available to t
         Object model
         Dynamic model
         User interface—navigational paths and screen mock-ups
-
+Mobile App UI:       
+![image](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/177ae530-8469-4439-abfc-d0c54686373c)
 
 ### 4. Glossary
 ### 5. First Implementation
