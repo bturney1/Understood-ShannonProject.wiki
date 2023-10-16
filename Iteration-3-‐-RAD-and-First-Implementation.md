@@ -74,6 +74,6 @@ Data will be secured securely, with read access being exclusively available to t
 ### 5. First Implementation
 * Began working with Google Firestire Database on Firebase.
 * Implemented Firebase API on a sample local website to test connection to the database. Utilized sample HTML and CSS for the website, and javascript to import source scripts for firebase-app.js (basic firebase usage), firebase-auth.js (not utilized yet, but for user authentication), and firebase-firestore.js (for the firestore database functions). The script.js runs a function as soon as the page is loaded, which outputs all the current test data in from the database to the console log in the browser. 
-![image](https://github.com/bturney1/Understood-ShannonProject/assets/76751643/876b4b87-4aee-4412-ad42-0f098c3ac539)
+![image](https://github.com/bturney1/Understood-ShannonProject/assets/76751643/bf1e7ed3-b8ae-4502-8f63-81f701e2df2b)
 
 
