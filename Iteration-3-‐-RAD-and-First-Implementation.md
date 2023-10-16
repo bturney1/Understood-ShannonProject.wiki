@@ -23,14 +23,14 @@ Currently, Shannon only tracks vitals that are taken in-office or through hospit
 
 ***
 
-### 3. Proposed system
+## 3. Proposed system
 
 
 
-#### Overview
+### Overview
 In our system, Shannon healthcare providers will have access to a larger range of vitals that have been collected through the patient's own devices. The hospital will not have to issue any hardware, and will have data spanning nearly 100% availability, provided the patient continues to wear their smart watch.
 
-#### Functional requirements:
+### Functional requirements:
 Mobile app:
 * login as patient
 * Read data from HealthKit
@@ -44,26 +44,26 @@ Web UI:
 * view a list of their patients
 * navigate to a specific patient to view their health data history
 
-#### Non functional requirements:
-##### Usability
+### Non functional requirements:
+#### Usability
 The data we collect should have some way for Shannon to feed it into their electronic health records' system (Epic EHR).
-##### Reliability
+#### Reliability
 Health data should be collected into the mobile app even if for some reason the database is unreachable, and uploaded when the connection is restored.
-##### Performance
+#### Performance
 Battery drain should be considered wherever applicable, to minimize burden on patient's day-to-day usage.
-##### Supportability
+#### Supportability
 This system will exclusively function on devices running iOS 15 and greater, and requires a source of health sensors such as an Apple watch that publishes data to the HealthKit health store.
-##### Implementation
+#### Implementation
 App can be distributed through the official iOS App Store.
-##### Interface
+#### Interface
 The mobile app interface will be made with SwiftUI, and the web UI will be made in javascript and CSS.
-##### Packaging
+#### Packaging
 We currently do not rely on any external dependencies for any part of this project. All sections (mobile app, database, and web UI) are self-contained. A private API will be used to securely send data between endpoints and the database.
-##### Legal
+#### Legal
 Data will be secured securely, with read access being exclusively available to those who expressly need it because the patient is assigned to them.
 
-#### System models:
-### Scenarios:
+### System models:
+#### Scenarios:
 ![Patient Scenario](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/07979d8d-0c92-4109-96bd-4ece8ee7aa47)
 
         Use case model
