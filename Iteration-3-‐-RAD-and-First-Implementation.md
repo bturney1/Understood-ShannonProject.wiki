@@ -65,10 +65,11 @@ Data will be secured securely, with read access being exclusively available to t
 ### System models:
 #### Scenarios:
 ![Patient Scenario](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/07979d8d-0c92-4109-96bd-4ece8ee7aa47)
+#### Dynamic model:
+![Dynamic Model](https://github.com/bturney1/Understood-ShannonProject/assets/145424979/f407f63e-92b8-49cc-9965-b591bca1f1ea)
 
         Use case model
         Object model
-        Dynamic model
         User interface—navigational paths and screen mock-ups
 Mobile App UI:       
 ![image](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/177ae530-8469-4439-abfc-d0c54686373c)
