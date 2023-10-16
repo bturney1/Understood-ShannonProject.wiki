@@ -63,7 +63,9 @@ We currently do not rely on any external dependencies for any part of this proje
 Data will be secured securely, with read access being exclusively available to those who expressly need it because the patient is assigned to them.
 
 #### System models:
-        Scenarios
+### Scenarios:
+![Patient Scenario](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/07979d8d-0c92-4109-96bd-4ece8ee7aa47)
+
         Use case model
         Object model
         Dynamic model
