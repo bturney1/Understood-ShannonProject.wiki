@@ -56,7 +56,7 @@ This system will exclusively function on devices running iOS 15 and greater, and
 #### Implementation
 App can be distributed through the official iOS App Store.
 #### Interface
-The mobile app interface will be made with SwiftUI, and the web UI will be made in javascript and CSS.
+The mobile app interface will be made with SwiftUI, and the web UI will be made in HTML, CSS, and JavaScript.
 #### Packaging
 We currently do not rely on any external dependencies for any part of this project. All sections (mobile app, database, and web UI) are self-contained. A private API will be used to securely send data between endpoints and the database.
 #### Legal
