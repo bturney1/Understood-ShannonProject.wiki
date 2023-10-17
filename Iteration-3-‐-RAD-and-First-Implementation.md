@@ -70,9 +70,13 @@ Data will be secured securely, with read access being exclusively available to t
 #### Dynamic model:
 ![Dynamic Model](https://github.com/bturney1/Understood-ShannonProject/assets/145424979/f407f63e-92b8-49cc-9965-b591bca1f1ea)
 
-        Use case model
-        Object model
-        User interface—navigational paths and screen mock-ups
+#### Use case model
+![Use Case Diagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/2927b74d-5d1b-4644-a355-b067ec629d9d)
+
+#### Object model
+![Class Diagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/7fe29048-6b4e-4eb6-86d2-03feacafbca2)
+
+#### User interface—navigational paths and screen mock-ups
 Mobile App UI:       
 ![image](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/177ae530-8469-4439-abfc-d0c54686373c)
 
