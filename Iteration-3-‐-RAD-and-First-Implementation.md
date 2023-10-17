@@ -25,8 +25,6 @@ Currently, Shannon only tracks vitals that are taken in-office or through hospit
 
 ## 3. Proposed system
 
-
-
 ### Overview
 In our system, Shannon healthcare providers will have access to a larger range of vitals that have been collected through the patient's own devices. The hospital will not have to issue any hardware, and will have data spanning nearly 100% availability, provided the patient continues to wear their smart watch.
 
@@ -81,9 +79,11 @@ Mobile App UI:
 ![image](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/177ae530-8469-4439-abfc-d0c54686373c)
 
 ### 4. Glossary
+
 ### 5. First Implementation
 * Began working with Google Firestire Database on Firebase.
 * Implemented Firebase API on a sample local website to test connection to the database. Utilized sample HTML and CSS for the website, and javascript to import source scripts for firebase-app.js (basic firebase usage), firebase-auth.js (not utilized yet, but for user authentication), and firebase-firestore.js (for the firestore database functions). The script.js runs a function as soon as the page is loaded, which outputs all the current test data in from the database to the console log in the browser. 
 ![image](https://github.com/bturney1/Understood-ShannonProject/assets/76751643/bf1e7ed3-b8ae-4502-8f63-81f701e2df2b)
+* Started with a sample input/output login screen using Swift. This is code is located in https://github.com/bturney1/Understood-ShannonProject/tree/main/Prototyping.
 
 
