@@ -79,7 +79,9 @@ Mobile App UI:
 ![image](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/177ae530-8469-4439-abfc-d0c54686373c)
 
 ### 4. Glossary
-
+* HealthKit - a framework API provided by Apple for health and fitness data on iPhone and Apple Watch.
+* Firebase - the base location to assist in cross platform app development
+* Firestore - an application within Firebase which is used for building a cloud database
 ### 5. First Implementation
 * Began working with Google Firestire Database on Firebase.
 * Implemented Firebase API on a sample local website to test connection to the database. Utilized sample HTML and CSS for the website, and javascript to import source scripts for firebase-app.js (basic firebase usage), firebase-auth.js (not utilized yet, but for user authentication), and firebase-firestore.js (for the firestore database functions). The script.js runs a function as soon as the page is loaded, which outputs all the current test data in from the database to the console log in the browser. 
