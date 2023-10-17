@@ -78,6 +78,9 @@ Data will be secured securely, with read access being exclusively available to t
 Mobile App UI:       
 ![image](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/177ae530-8469-4439-abfc-d0c54686373c)
 
+Web App UI: 
+![Provider_Side drawio](https://github.com/bturney1/Understood-ShannonProject/assets/76751643/e1f2ede7-a389-448b-a6c3-e773dd975f20)
+
 ### 4. Glossary
 * HealthKit - a framework API provided by Apple for health and fitness data on iPhone and Apple Watch.
 * Firebase - the base location to assist in cross platform app development
