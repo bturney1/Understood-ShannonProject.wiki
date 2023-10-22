@@ -6,9 +6,7 @@ This project is for Shannon, a medical center that serves all of San Angelo, Tex
 ### References
 ### Overview
 This system will grab the patient's vitals from Apple's HealthKit. These vitals will be sent to a database and displayed for the patient to view on their personal phone. Then the health professional will have a website to access patient's vitals. The website will present a dashboard which will give notifications and alerts for vitals that are concerning. Then from the dashboard the professional can search for a specific patient or view the patient that gave the notification or alert. The search will be alphabetically sorted, and will give the list of patients that use the monitoring app. Clicking on a patient would give the patient profile, that will display all their vitals and give some analyzation for trends or warning.
-# 2. Current software architecture
-Explain the existing system (if you do not have, skip).
-# 3. Proposed software architecture
+# 2. Proposed software architecture
 ### Overview
 ### Subsystem decomposition
 A [UML Package Diagram](https://www.uml-diagrams.org/package-diagrams-overview.html) to depict the packages or subsystems in your system.
@@ -22,7 +20,7 @@ Access matrix, which users access which parts of the software.
 Describe how the global software control is implemented. In particular, this section should describe how requests are initiated and how subsystems synchronize. This section should list and address synchronization and concurrency issues.
 ### Boundary conditions
 List and describe the boundary conditions: startup, shutdown, and error behavior of the system.
-# 4. Subsystem services
+# 3. Subsystem services
 UML Class Diagram for each subsystem in 3.ii
 # Glossary
 # Appendix. Project Plan
