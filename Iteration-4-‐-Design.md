@@ -18,7 +18,8 @@ This system will grab the patient's vitals from Apple's HealthKit. These vitals 
 ### Persistent data management
 A database model such as [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or a [NoSQL data model](https://docs.mongodb.com/manual/core/data-modeling-introduction/).
 ### Access control and security
-Access matrix, which users access which parts of the software.
+![AccessMatrix](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/ba20a7fe-2637-4634-a47b-bc114f3b48e3)
+
 ### Global software control
 From the patient app, it would request login information when the patient logs in to verify login information. It would then send data to the database when the patient first logs into the app and periodically, about every 20 minutes, as long as the app is running or in the background. The patient data would not be sent when the app is suspended. Then from the professional website, it would request login information when the professional logs into the webpage to verify login information. It would request patient data when their is a refresh of the page or accessing different page.
 ### Boundary conditions
