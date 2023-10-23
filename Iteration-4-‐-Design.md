@@ -30,7 +30,7 @@ iOS app
 
 Database:
 * Startup: No action needed.
-* Shutdown: Firebase should experience near 0 downtime. No action should be taken on shutdown because all shutdowns should be unexpected.\
+* Shutdown: Firebase should experience near 0 downtime. No action should be taken on shutdown because all shutdowns should be unexpected.
 * Error - data or user unrecognized: either request re-send of data or blacklist that client if it is deemed malicious.     
 
 Healthcare Interface:
