@@ -12,7 +12,7 @@ This system will grab the patient's vitals from Apple's HealthKit. These vitals 
 # 2. Proposed software architecture
 ### Overview
 ### Subsystem decomposition
-A [UML Package Diagram](https://www.uml-diagrams.org/package-diagrams-overview.html) to depict the packages or subsystems in your system.
+![PackageDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/a5aab72f-a23a-4c90-80c6-728e00658c38)
 ### Hardware/software mapping
 A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-hardware-software-mapping) to depict what software components are deployed on what kind of hardware components.
 ### Persistent data management
