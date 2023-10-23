@@ -23,7 +23,20 @@ A database model such as [Entity-Relationship Diagram](https://drawio-app.com/en
 ### Global software control
 From the patient app, it would request login information when the patient logs in to verify login information. It would then send data to the database when the patient first logs into the app and periodically, about every 20 minutes, as long as the app is running or in the background. The patient data would not be sent when the app is suspended. Then from the professional website, it would request login information when the professional logs into the webpage to verify login information. It would request patient data when their is a refresh of the page or accessing different page.
 ### Boundary conditions
-List and describe the boundary conditions: startup, shutdown, and error behavior of the system.
+iOS app
+* Startup: Establish connection with firebase and send a backlog of data from before the app was started.
+* Shutdown (close): No special behavior needed.
+* Error - Connection cannot be established: data remains in HealthKit's HealthStore, so the app can send the backlog when the connection is reestablished.       
+
+Database:
+* Startup: No action needed.
+* Shutdown: Firebase should experience near 0 downtime. No action should be taken on shutdown because all shutdowns should be unexpected.\
+* Error - data or user unrecognized: either request re-send of data or blacklist that client if it is deemed malicious.     
+
+Healthcare Interface:
+* Startup: Sign in with user, fetch new patient data
+* Shutdown: No action needed.
+* Error - unrecognized data: request a refresh.
 # 3. Subsystem services
 UML Class Diagram for each subsystem in 3.ii
 # Glossary
