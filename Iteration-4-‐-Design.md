@@ -14,7 +14,7 @@ This system will grab the patient's vitals from Apple's HealthKit. These vitals 
 ### Subsystem decomposition
 ![PackageDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/a5aab72f-a23a-4c90-80c6-728e00658c38)
 ### Hardware/software mapping
-A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-hardware-software-mapping) to depict what software components are deployed on what kind of hardware components.
+![DeploymentDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/0fc3e2d0-63d3-4b41-84ef-1acfb543dc17)
 ### Persistent data management
 A database model such as [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or a [NoSQL data model](https://docs.mongodb.com/manual/core/data-modeling-introduction/).
 ### Access control and security
