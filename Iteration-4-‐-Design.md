@@ -20,7 +20,7 @@ A database model such as [Entity-Relationship Diagram](https://drawio-app.com/en
 ### Access control and security
 Access matrix, which users access which parts of the software.
 ### Global software control
-Describe how the global software control is implemented. In particular, this section should describe how requests are initiated and how subsystems synchronize. This section should list and address synchronization and concurrency issues.
+From the patient app, it would request login information when the patient logs in to verify login information. It would then send data to the database when the patient first logs into the app and periodically, about every 20 minutes, as long as the app is running or in the background. The patient data would not be sent when the app is suspended. Then from the professional website, it would request login information when the professional logs into the webpage to verify login information. It would request patient data when their is a refresh of the page or accessing different page.
 ### Boundary conditions
 List and describe the boundary conditions: startup, shutdown, and error behavior of the system.
 # 3. Subsystem services
