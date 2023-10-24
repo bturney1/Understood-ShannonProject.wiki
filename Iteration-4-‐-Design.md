@@ -18,8 +18,8 @@ This system will grab the patient's vitals from Apple's HealthKit. These vitals 
 ### Hardware/software mapping
 ![DeploymentDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/0fc3e2d0-63d3-4b41-84ef-1acfb543dc17)
 ### Persistent data management
-A database model such as [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or a [NoSQL data model](https://docs.mongodb.com/manual/core/data-modeling-introduction/).
-### Access control and security
+noSQL Data base model using collections and documents, each collection will have many documents.
+![Database Model noSQL drawio](https://github.com/bturney1/Understood-ShannonProject/assets/76751643/021c890c-2c42-4772-b0e5-e9e4754b29ed)     
 ![AccessMatrix](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/ba20a7fe-2637-4634-a47b-bc114f3b48e3)
 
 ### Global software control
@@ -31,9 +31,6 @@ iOS app
 * Error - Connection cannot be established: data remains in HealthKit's HealthStore, so the app can send the backlog when the connection is reestablished.       
 
 Database:     
-noSQL Data base model using collections and documents, each collection will have many documents.
-![Database Model noSQL drawio](https://github.com/bturney1/Understood-ShannonProject/assets/76751643/021c890c-2c42-4772-b0e5-e9e4754b29ed)
-
 * Startup: No action needed.
 * Shutdown: Firebase should experience near 0 downtime. No action should be taken on shutdown because all shutdowns should be unexpected.
 * Error - data or user unrecognized: either request re-send of data or blacklist that client if it is deemed malicious.     
