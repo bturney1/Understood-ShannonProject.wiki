@@ -19,7 +19,8 @@ This system will grab the patient's vitals from Apple's HealthKit. These vitals 
 ![DeploymentDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/0fc3e2d0-63d3-4b41-84ef-1acfb543dc17)
 ### Persistent data management
 noSQL Data base model using collections and documents, each collection will have many documents.
-![Database Model noSQL drawio](https://github.com/bturney1/Understood-ShannonProject/assets/76751643/021c890c-2c42-4772-b0e5-e9e4754b29ed)     
+![Database Model noSQL drawio](https://github.com/bturney1/Understood-ShannonProject/assets/76751643/021c890c-2c42-4772-b0e5-e9e4754b29ed)  
+### Access control and security   
 ![AccessMatrix](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/ba20a7fe-2637-4634-a47b-bc114f3b48e3)
 
 ### Global software control
