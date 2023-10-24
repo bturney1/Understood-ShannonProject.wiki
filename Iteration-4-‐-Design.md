@@ -2,11 +2,13 @@
 ### Purpose of the system
 This project is for Shannon, a medical center that serves all of San Angelo, Texas. Shannon would like to better their monitoring of patients with the use of Apple Watches. So they reached out to us to create a system that tracks the patient's vitals through the Apple Watch and then analyze and display them to health professionals.
 ### Design goals
+A main design goal for these systems is to make it easy for the health professional to view and analyze data of their patients. This can be achieved by the design of the overall system being compact with its uses. The use of HealthKit is essential but also makes it easy to acquire the health data tracked by Apple Watches. Then with the use of SwiftUI we can make a UI for the patients to easily use the app and send their data.
 ### Definitions, acronyms, and abbreviations
+* HealthKit - a framework API provided by Apple for health and fitness data on iPhone and Apple Watch.
+* SwiftUI - a framework for Apple products that provides views, controls, and layouts for user interfaces
 ### References
 HealthKit documentation - https://developer.apple.com/documentation/healthkit      
-SwiftUI documentation - https://developer.apple.com/documentation/swiftui     
-Firebase documentation - https://firebase.google.com/docs/reference/js     
+SwiftUI documentation - https://developer.apple.com/documentation/swiftui        
 ### Overview
 This system will grab the patient's vitals from Apple's HealthKit. These vitals will be sent to a database and displayed for the patient to view on their personal phone. Then the health professional will have a website to access patient's vitals. The website will present a dashboard which will give notifications and alerts for vitals that are concerning. Then from the dashboard the professional can search for a specific patient or view the patient that gave the notification or alert. The search will be alphabetically sorted, and will give the list of patients that use the monitoring app. Clicking on a patient would give the patient profile, that will display all their vitals and give some analyzation for trends or warning.
 # 2. Proposed software architecture
