@@ -30,7 +30,10 @@ iOS app
 * Shutdown (close): No special behavior needed.
 * Error - Connection cannot be established: data remains in HealthKit's HealthStore, so the app can send the backlog when the connection is reestablished.       
 
-Database:
+Database:     
+noSQL Data base model using collections and documents, each collection will have many documents.
+![Database Model noSQL drawio](https://github.com/bturney1/Understood-ShannonProject/assets/76751643/021c890c-2c42-4772-b0e5-e9e4754b29ed)
+
 * Startup: No action needed.
 * Shutdown: Firebase should experience near 0 downtime. No action should be taken on shutdown because all shutdowns should be unexpected.
 * Error - data or user unrecognized: either request re-send of data or blacklist that client if it is deemed malicious.     
