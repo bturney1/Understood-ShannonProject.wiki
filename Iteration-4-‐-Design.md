@@ -14,7 +14,7 @@ This system will grab the patient's vitals from Apple's HealthKit. These vitals 
 # 2. Proposed software architecture
 ### Overview
 ### Subsystem decomposition
-![PackageDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/a5aab72f-a23a-4c90-80c6-728e00658c38)
+![PackageDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/26f3fdf8-0403-414a-95f1-0e4d6cd3db5f)
 ### Hardware/software mapping
 ![DeploymentDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/0fc3e2d0-63d3-4b41-84ef-1acfb543dc17)
 ### Persistent data management
@@ -41,7 +41,8 @@ Healthcare Interface:
 * Shutdown: No action needed.
 * Error - unrecognized data: request a refresh.
 # 3. Subsystem services
-UML Class Diagram for each subsystem in 3.ii
+![ClassPackagaeDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/fbde66d5-7413-4d77-b34a-f94318033b4b)
+
 # Glossary
 # Appendix. Project Plan
 Project tasks (product backlog) and time needed to implement with a deadline.
