@@ -24,7 +24,7 @@ noSQL Data base model using collections and documents, each collection will have
 ![AccessMatrix](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/ba20a7fe-2637-4634-a47b-bc114f3b48e3)
 
 ### Global software control
-From the patient app, it would request login information when the patient logs in to verify login information. It would then send data to the database when the patient first logs into the app and periodically, about every 20 minutes, as long as the app is running or in the background. The patient data would not be sent when the app is suspended. Then from the professional website, it would request login information when the professional logs into the webpage to verify login information. It would request patient data when their is a refresh of the page or accessing different page.
+From the patient app, it would request login information when the patient logs in to verify login information. It would then send data to the database when the patient first logs into the app and periodically, about every 20 minutes, as long as the app is running or in the background. The patient data would not be sent when the app is suspended. Then from the professional website, it would request login information when the professional logs into the webpage to verify login information. It would request patient data when there is a refresh of the page and when accessing a new page.
 ### Boundary conditions
 iOS app
 * Startup: Establish connection with firebase and send a backlog of data from before the app was started.
@@ -44,5 +44,9 @@ Healthcare Interface:
 ![ClassPackagaeDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/fbde66d5-7413-4d77-b34a-f94318033b4b)
 
 # Glossary
+Firebase - A suite of cloud computing services available from Google. For this project, Firebase is the platform hosting the database.      
+HealthKit - An API provided by Apple used to access health information from iOS devices.     
+HealthStore - A type of object in the HealthKit framework which allows us to manage health data.
+SwiftUI - A framework provided by Apple to help programmers write user interfaces for Apple devices in the swift programming language.     
 # Appendix. Project Plan
 Project tasks (product backlog) and time needed to implement with a deadline.
