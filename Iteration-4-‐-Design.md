@@ -16,13 +16,13 @@ This system will grab the patient's vitals from Apple's HealthKit. These vitals 
 ### Subsystem decomposition
 ![PackageDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/26f3fdf8-0403-414a-95f1-0e4d6cd3db5f)
 ### Hardware/software mapping
-![DeploymentDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/0fc3e2d0-63d3-4b41-84ef-1acfb543dc17)
+
 ### Persistent data management
 noSQL Data base model using collections and documents, each collection will have many documents.
 ![Database Model noSQL drawio](https://github.com/bturney1/Understood-ShannonProject/assets/76751643/021c890c-2c42-4772-b0e5-e9e4754b29ed)  
 ### Access control and security   
 ![AccessMatrix](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/ba20a7fe-2637-4634-a47b-bc114f3b48e3)
-
+![DeploymentDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/3641fb90-97cf-420e-b55b-905f40d7eded)
 ### Global software control
 From the patient app, it would request login information when the patient logs in to verify login information. It would then send data to the database when the patient first logs into the app and periodically, about every 20 minutes, as long as the app is running or in the background. The patient data would not be sent when the app is suspended. Then from the professional website, it would request login information when the professional logs into the webpage to verify login information. It would request patient data when there is a refresh of the page and when accessing a new page.
 ### Boundary conditions
@@ -44,7 +44,7 @@ Healthcare Interface:
 ![ClassPackagaeDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/fbde66d5-7413-4d77-b34a-f94318033b4b)
 
 # Glossary
-Firebase - A suite of cloud computing services available from Google. For this project, Firebase is the platform hosting the database.      
+Firebase - A suite of cloud computing services available from Google. For this project, Firebase is the platform hosting the database and webserver.      
 HealthKit - An API provided by Apple used to access health information from iOS devices.     
 HealthStore - A type of object in the HealthKit framework which allows us to manage health data.
 SwiftUI - A framework provided by Apple to help programmers write user interfaces for Apple devices in the swift programming language.     
