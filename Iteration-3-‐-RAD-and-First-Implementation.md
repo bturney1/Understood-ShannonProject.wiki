@@ -30,17 +30,21 @@ In our system, Shannon healthcare providers will have access to a larger range o
 
 ### Functional requirements:
 Mobile app:
-* login as patient
+* Login as patient
 * Read data from HealthKit
 * Analyze data for trends
 * Display this data to the patient in-app
-* Send data and analysis to our database
+* Send data to our database
+* Allow patient to recover account information
 
 Web UI:
-* login as healthcare professional
-* view priority notifications about only their patients
-* view a list of their patients
-* navigate to a specific patient to view their health data history
+* Login as healthcare professional
+* View priority notifications about only their patients
+* View a list of their patients
+* Navigate to a specific patient to view their health data history
+* Perform analysis of the patient's vitals
+* Visualize the flow of the patient's vitals
+* Allow professional to recover account information
 
 ### Non functional requirements:
 #### Usability
@@ -62,9 +66,9 @@ Data will be secured securely, with read access being exclusively available to t
 
 ### System models:
 #### Scenarios:
-Mobile App:\
+Patient Mobile App:\
 ![Patient Scenario](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/07979d8d-0c92-4109-96bd-4ece8ee7aa47)\
-Web App:\
+Health Professional Web App:\
 ![HealthScenario](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/fc46f245-2360-43d6-ae30-39be25a1e959)
 
 #### Dynamic model:
