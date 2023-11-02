@@ -75,7 +75,7 @@ Health Professional Web App:\
 ![Dynamic Model](https://github.com/bturney1/Understood-ShannonProject/assets/145424979/f407f63e-92b8-49cc-9965-b591bca1f1ea)
 
 #### Use case model
-![Use Case Diagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/2927b74d-5d1b-4644-a355-b067ec629d9d)
+![UseCaseDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/4da2fd7b-3394-40c0-add5-ddab1f55c8e7)
 
 #### Object model
 ![Class Diagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/7fe29048-6b4e-4eb6-86d2-03feacafbca2)
