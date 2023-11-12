@@ -14,7 +14,7 @@ This system will grab the patient's vitals from Apple's HealthKit. These vitals 
 # 2. Proposed software architecture
 ### Overview
 ### Subsystem decomposition
-![PackageDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/26f3fdf8-0403-414a-95f1-0e4d6cd3db5f)
+![PackageDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/8f74fe5a-5b2c-47a5-9d65-ca6794c8c374)
 ### Hardware/software mapping
 ![DeploymentDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/3641fb90-97cf-420e-b55b-905f40d7eded)
 ### Persistent data management
