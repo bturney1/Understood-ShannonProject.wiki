@@ -40,7 +40,8 @@ Healthcare Interface:
 * Shutdown: No action needed.
 * Error - unrecognized data: request a refresh.
 # 3. Subsystem services
-![ClassPackagaeDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/fbde66d5-7413-4d77-b34a-f94318033b4b)
+Professional website:   
+![ProfessionalWebsiteClassSystem](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/d1702a29-3a7e-4fd6-ac0d-be599af6b37a)
 
 # Glossary
 Firebase - A suite of cloud computing services available from Google. For this project, Firebase is the platform hosting the database and webserver.      
