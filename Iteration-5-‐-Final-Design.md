@@ -43,7 +43,7 @@ Healthcare Interface:
 Professional website:   
 ![ProfessionalWebsiteClassSystem](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/d1702a29-3a7e-4fd6-ac0d-be599af6b37a)
 Patient app:   
-![ClassPackagaeDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/42c2baef-4c02-479f-b666-b1bc3b248601)
+![PatientAppClassSystem](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/a491eec0-8676-438c-92b0-74decdbc5336)   
 
 # Glossary
 Firebase - A suite of cloud computing services available from Google. For this project, Firebase is the platform hosting the database and webserver.      
