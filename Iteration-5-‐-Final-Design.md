@@ -52,4 +52,4 @@ HealthStore - A type of object in the HealthKit framework which allows us to man
 SwiftUI - A framework provided by Apple to help programmers write user interfaces for Apple devices in the swift programming language.     
 # Appendix. Project Plan
 Some project tasks on our timeline.
-![image](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/c7b88324-b6df-4592-b66c-626ed68d168b)
+![image](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/c37292d5-42d8-46bf-bf73-f3067ef56e08)
