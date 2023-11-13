@@ -41,7 +41,7 @@ Healthcare Interface:
 * Error - unrecognized data: request a refresh.
 # 3. Subsystem services
 Professional website:   
-![ProfessionalWebsiteClassSystem](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/d1702a29-3a7e-4fd6-ac0d-be599af6b37a)
+![ProfessionalWebsiteClassSystem](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/d1702a29-3a7e-4fd6-ac0d-be599af6b37a)   
 Patient app:   
 ![PatientAppClassSystem](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/a491eec0-8676-438c-92b0-74decdbc5336)   
 
