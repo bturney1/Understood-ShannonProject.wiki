@@ -32,19 +32,15 @@ In our system, Shannon healthcare providers will have access to a larger range o
 Mobile app:
 * Login as patient
 * Read data from HealthKit
-* Analyze data for trends
 * Display this data to the patient in-app
 * Send data to our database
-* Allow patient to recover account information
 
 Web UI:
 * Login as healthcare professional
 * View priority notifications about only their patients
 * View a list of their patients
 * Navigate to a specific patient to view their health data history
-* Perform analysis of the patient's vitals
 * Visualize the flow of the patient's vitals
-* Allow professional to recover account information
 
 ### Non functional requirements:
 #### Usability
