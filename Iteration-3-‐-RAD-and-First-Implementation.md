@@ -5,8 +5,8 @@ This project is for Shannon, a medical center that serves all of San Angelo, Tex
 The system will include 3 major parts: The mobile app, the database, and the web UI. The mobile app will be used by patients, and the web UI will be used by healthcare providers. The database will only be accessible to administrators, and should only serve as a backend.
 The app will gather health data through Apple's HealthKit framework and push the data and results to the database. The webUI will retrieve patient health data from the database and allow for healthcare providers to read it.
 ### Objectives and success criteria of the project
- * Allow health professionals easy access of patient vitals
- * Give health professionals trends and warnings for patients
+ * Allow health professionals easy access of their patient's vitals.
+ * Give health professionals warnings for their patients.
 ### Definitions, acronyms, and abbreviations
  * HealthKit - a framework API provided by Apple for health and fitness data on iPhone and Apple Watch.
  * Firebase - the base location to assist in cross platform app development
