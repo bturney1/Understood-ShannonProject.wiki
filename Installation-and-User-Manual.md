@@ -1,2 +1,2 @@
-For installation: https://github.com/bturney1/Understood-ShannonProject/blob/main/Installation/installation.pdf
-For user manual: https://github.com/bturney1/Understood-ShannonProject/blob/main/Installation/userManual.pdf
+### [Installation](https://github.com/bturney1/Understood-ShannonProject/blob/main/Installation/installation.pdf)
+### [User Manual](https://github.com/bturney1/Understood-ShannonProject/blob/main/Installation/userManual.pdf)
