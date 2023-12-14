@@ -1,1 +1,1 @@
-jlansdfs
+For installation: https://github.com/bturney1/Understood-ShannonProject/blob/main/Installation/installation.pdf
