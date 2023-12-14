@@ -78,7 +78,7 @@ Health Professional Web App:\
 
 #### User interface—navigational paths and screen mock-ups
 Mobile App UI:       
-![mobileUI drawio](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/b5ef6f93-35b2-447f-9db3-346a11ea7165)
+![MobileAppUI](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/d71238a6-d5f2-4601-92ac-de1db67ed15e)
 
 Web App UI: 
 ![Provider_Side drawio](https://github.com/bturney1/Understood-ShannonProject/assets/76751643/e1f2ede7-a389-448b-a6c3-e773dd975f20)
