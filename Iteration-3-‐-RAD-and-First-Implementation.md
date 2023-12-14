@@ -81,7 +81,7 @@ Mobile App UI:
 ![MobileAppUI](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/d71238a6-d5f2-4601-92ac-de1db67ed15e)
 
 Website UI: 
-![WebsiteUI](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/9ab89a1a-d751-4768-a026-0b22c2c70bc3)
+![WebsiteUI](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/58d842f1-fd52-4f9f-b0d6-aee58522a07c)
 
 ### 4. Glossary
 * HealthKit - a framework API provided by Apple for health and fitness data on iPhone and Apple Watch.
