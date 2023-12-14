@@ -16,7 +16,7 @@ This system will grab the patient's vitals from Apple's HealthKit. These vitals 
 ### Subsystem decomposition
 ![PackageDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/8f74fe5a-5b2c-47a5-9d65-ca6794c8c374)
 ### Hardware/software mapping
-![DeploymentDiagram](https://github.com/bturney1/Understood-ShannonProject/assets/63514689/3641fb90-97cf-420e-b55b-905f40d7eded)
+![HardwareMapping](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/62fbbdf3-3afc-49fe-be9e-cb7da804743c)
 ### Persistent data management
 noSQL Data base model.
 ![Database Model noSQL drawio (1)](https://github.com/bturney1/Understood-ShannonProject/assets/76751643/159e304d-a9e7-4512-a195-b319bffb5178)
