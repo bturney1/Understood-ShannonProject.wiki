@@ -63,7 +63,7 @@ Data will be secured securely, with read access being exclusively available to t
 ### System models:
 #### Scenarios:
 Patient Mobile App:\
-![Patient Scenario](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/07979d8d-0c92-4109-96bd-4ece8ee7aa47)\
+![Patient Scenario](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/f20cbdd0-f1f7-404e-8c9f-4653db0537ce)\
 Health Professional Web App:\
 ![HealthScenario](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/fc46f245-2360-43d6-ae30-39be25a1e959)
 
