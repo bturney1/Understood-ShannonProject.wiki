@@ -44,7 +44,10 @@ Professional website:
 ![ProfessionalWebsiteClassSystem](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/d1702a29-3a7e-4fd6-ac0d-be599af6b37a)   
 Patient app:   
 ![PatientAppClassSystem](https://github.com/bturney1/Understood-ShannonProject/assets/128557678/a491eec0-8676-438c-92b0-74decdbc5336)   
-
+# 4. Implementation
+The structure of the code is that each folder has a sub system, except the database. The folder titled, PatientApp, has the XCode project file in it
+this can be put into XCode. There are two main files with all the written code, LoginView and ContentView, these are both swift files. These folders and
+files were produced by Benjamin Turney and Victor Savala. Then the folder titled, ProfessionalWebpage, has the HTML, CSS, and JavaScript that went into building the website. All the HTML's are in the main ProfessionalWebpage folder, while the CSS and JavaScript are in the CSS and Scripts folders. These folders and files were produced by Benjamin Turney and Ethan Clark.
 # Glossary
 Firebase - A suite of cloud computing services available from Google. For this project, Firebase is the platform hosting the database and webserver.      
 HealthKit - An API provided by Apple used to access health information from iOS devices.     
